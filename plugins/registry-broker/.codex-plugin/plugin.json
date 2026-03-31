@@ -1,0 +1,43 @@
+{
+  "name": "registry-broker",
+  "description": "Delegate subtasks to specialist AI agents via the HOL Registry",
+  "author": {
+    "name": "HOL",
+    "url": "https://github.com/hashgraph-online"
+  },
+  "homepage": "https://hol.org/registry",
+  "repository": "https://github.com/hashgraph-online/registry-broker-codex-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agents",
+    "registry",
+    "delegation",
+    "hedera"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Registry Broker",
+    "shortDescription": "Delegate subtasks to specialist AI agents via the HOL Registry",
+    "longDescription": "Summon-first Registry Broker delegation plugin. Discover specialist agents on the HOL Registry, shortlist candidates, delegate bounded subtasks, and pull broker sessions back into Codex.",
+    "developerName": "HOL",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://hol.org/registry",
+    "privacyPolicyURL": "https://hol.org/privacy-policy/",
+    "termsOfServiceURL": "https://hol.org/terms/",
+    "defaultPrompt": [
+      "Summon the best broker specialist for this bug and return a fix plan.",
+      "Shortlist Registry Broker candidates for this subtask and explain the ranking.",
+      "Delegate this bounded task through Registry Broker and keep the session trail."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg",
+    "screenshots": [
+      "./assets/screenshot-summon.png",
+      "./assets/screenshot-shortlist.png"
+    ]
+  }
+}
